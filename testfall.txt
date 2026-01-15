@@ -1,0 +1,22 @@
+Test Case ID	Title	Preconditions
+TC_LOGIN_001	Login with valid credentials	User is registered with proper permissions
+TC_BROADCAST_001	Access list of broadcasts after login	User is logged in
+TC_BROADCAST_002	Access broadcast comment feature	User has access to at least one broadcast
+TC_BROADCAST_003	Access broadcast graphics control	User has graphics control permission for a broadcast
+TC_BROADCAST_004	Access broadcast filming feature	User has filming permission for a broadcast
+TC_COMMENT_001	Comment in remote mode displays video player	User has remote access to a live broadcast
+TC_COMMENT_002	Comment in on-venue mode hides video player	User is physically at the venue or granted on-venue access
+TC_COMMENT_003	Switch between remote and on-venue comment modes	User has access to both modes for the broadcast
+TC_OFFSET_001	Set commentary offset from backoffice	User has access to backoffice; broadcast is available
+TC_OFFSET_002	Set commentary offset from commentary page	User has access to commentary interface
+TC_OFFSET_003	Verify offset affects broadcast sync	Offset has been set in backoffice or commentary page
+TC_OFFSET_004	Offset value persists across sessions	Offset has been set for a broadcast
+TC_REMOTE_001	Broadcast starts at expected start time	Remote Control enabled; valid future schedule exists in backoffice
+TC_REMOTE_002	Broadcast ends at expected end time	Remote Control enabled; broadcast is running from schedule
+TC_REMOTE_003	Upcoming broadcast starts after previous one ends	Multiple broadcasts scheduled consecutively; Remote Control enabled
+TC_REMOTE_004	Verify no overlap between consecutive broadcasts	Multiple broadcasts scheduled with no overlap; Remote Control enabled
+TC_REMOTE_005	Switch broadcast on new start command in remote control mode	App is in remote control mode and currently broadcasting Broadcast A
+TC_VENUE_001	Enable remote control for a venue	User is logged in and has venue access
+TC_VENUE_002	Verify auto filming based on backoffice schedule	Remote Control enabled; valid schedule set in backoffice
+TC_VENUE_003	Access broadcasts from venue page	User is logged in and has venue access
+TC_VENUE_004	Access venue via access link without login	Access link is generated in backoffice for a venue with remote control enabled
